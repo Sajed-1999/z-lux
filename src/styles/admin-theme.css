@@ -1,0 +1,69 @@
+/* ===== Admin pages: make text readable on dark theme ===== */
+
+/* Sections + cards */
+.admin-page,
+.admin-page .card,
+.admin-page .card-body {
+  color: #f2f2f2;
+}
+
+/* Titles */
+.admin-page h1,
+.admin-page h2,
+.admin-page h3,
+.admin-page h4,
+.admin-page h5,
+.admin-page h6 {
+  color: #f2f2f2 !important;
+}
+
+/* Common text */
+.admin-page p,
+.admin-page span,
+.admin-page small,
+.admin-page div,
+.admin-page label {
+  color: #f2f2f2;
+}
+
+/* Tables */
+.admin-page table,
+.admin-page thead,
+.admin-page tbody,
+.admin-page tr,
+.admin-page th,
+.admin-page td {
+  color: #f2f2f2 !important;
+}
+
+.admin-page .table thead th {
+  border-bottom: 1px solid rgba(212, 175, 55, 0.25) !important;
+}
+
+.admin-page .table tbody tr {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+/* Muted text still visible */
+.admin-page .text-muted {
+  color: rgba(242, 242, 242, 0.65) !important;
+}
+
+/* Inputs (optional, nicer on dark bg) */
+.admin-page .form-control,
+.admin-page .form-select,
+.admin-page textarea {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: #f2f2f2 !important;
+  border: 1px solid rgba(212, 175, 55, 0.25) !important;
+}
+
+.admin-page .form-control::placeholder,
+.admin-page textarea::placeholder {
+  color: rgba(242, 242, 242, 0.55) !important;
+}
+
+/* Badge text */
+.admin-page .badge {
+  color: #111 !important;
+}

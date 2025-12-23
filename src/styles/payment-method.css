@@ -1,0 +1,41 @@
+.payment label {
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.payment button {
+  padding: 8px 15px;
+  border-radius: 5px;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  outline: none;
+}
+/* FIX: Payment Information text not visible */
+.payment__info,
+.payment__info * {
+  color: #f2f2f2 !important;  /* visible on dark background */
+}
+
+.payment__info label,
+.payment__info p,
+.payment__info span,
+.payment__info h5,
+.payment__info h6 {
+  color: #f2f2f2 !important;
+}
+
+/* Gold radio accent (nice with your theme) */
+.payment__info input[type="radio"] {
+  accent-color: #d4af37;
+}
+
+/* Make each radio row align nicely */
+.payment__info label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+}

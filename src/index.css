@@ -1,0 +1,171 @@
+/* ======== google fonts ======== */
+@import url("https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@300;400;600;700;900&display=swap");
+
+/* ========= THEME (Gold + Black) ========= */
+:root {
+  --bg: #070707;
+  --bg-2: #0c0c0c;
+  --surface: rgba(255, 255, 255, 0.04);
+  --surface-2: rgba(255, 255, 255, 0.06);
+  --border: rgba(212, 175, 55, 0.22);
+
+  --gold: #d4af37;
+  --gold-2: #c79f2a;
+
+  --text: rgba(255, 255, 255, 0.95);
+  --muted: rgba(255, 255, 255, 0.70);
+
+  --shadow: 0 14px 35px rgba(0, 0, 0, 0.45);
+  --radius: 14px;
+
+  --primary: #0b0b0b;
+--primary-rgb: 11, 11, 11;
+
+--accent: #d4af37;
+--accent-rgb: 212, 175, 55;
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Source Sans Pro", sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(900px 500px at 18% 12%, rgba(212, 175, 55, 0.10), transparent 60%),
+    radial-gradient(700px 420px at 90% 20%, rgba(212, 175, 55, 0.08), transparent 55%),
+    linear-gradient(180deg, var(--bg), var(--bg-2));
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a { text-decoration: none; color: inherit; }
+a:hover { color: var(--gold); }
+
+ul { margin: 0; list-style: none; }
+
+/* Typography */
+h1,h2,h3,h4,h5,h6 {
+  color: var(--text);
+  font-weight: 700;
+  margin-bottom: 0;
+}
+
+.section__title {
+  color: var(--text);
+  font-weight: 800;
+  font-size: 2rem;
+  letter-spacing: 0.2px;
+}
+
+.section__subtitle {
+  color: var(--gold);
+  font-weight: 700;
+  font-size: 1.1rem;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.section__description {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 30px;
+}
+
+section { padding: 55px 0; }
+
+/* Buttons (bootstrap + your .btn) */
+.btn,
+button.btn {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  transition: 0.2s ease;
+}
+
+.btn-primary,
+.btn.btn-primary {
+  background: var(--gold) !important;
+  border-color: var(--gold) !important;
+  color: #000 !important;
+  font-weight: 700;
+}
+
+.btn-primary:hover,
+.btn.btn-primary:hover {
+  background: var(--gold-2) !important;
+  border-color: var(--gold-2) !important;
+  transform: translateY(-1px);
+}
+
+.btn-dark,
+.btn.btn-dark {
+  background: rgba(255,255,255,0.06) !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
+
+.btn-dark:hover,
+.btn.btn-dark:hover {
+  background: rgba(255,255,255,0.10) !important;
+  transform: translateY(-1px);
+}
+
+.btn-outline-light {
+  border-color: var(--border) !important;
+}
+
+/* Cards / Panels (reactstrap Card + your components) */
+.card,
+.car__item,
+.testimonial__card,
+.blog__item,
+.service__item {
+  background: var(--surface) !important;
+  border: 1px solid rgba(255,255,255,0.08) !important;
+  border-radius: var(--radius) !important;
+  box-shadow: var(--shadow);
+  color: var(--text);
+}
+
+.card:hover,
+.car__item:hover {
+  border-color: var(--border) !important;
+}
+
+/* Inputs (forms, search box, etc.) */
+input, select, textarea {
+  background: rgba(255,255,255,0.04) !important;
+  border: 1px solid rgba(255,255,255,0.10) !important;
+  color: var(--text) !important;
+  border-radius: 10px !important;
+  outline: none !important;
+}
+
+input::placeholder, textarea::placeholder {
+  color: rgba(255,255,255,0.55) !important;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--gold) !important;
+  box-shadow: 0 0 0 3px rgba(212,175,55,0.18) !important;
+}
+
+/* Fix common Bootstrap “white” helpers */
+.bg-white, .bg-light { background: transparent !important; }
+.text-dark { color: var(--text) !important; }
+
+/* Accent helpers */
+.text-accent { color: var(--gold) !important; }
+.border-accent { border-color: var(--border) !important; }
+
+/* Responsive */
+@media (max-width: 768px) {
+  section { padding: 35px 0; }
+  .section__title { font-size: 1.6rem; }
+  .section__subtitle { font-size: 1rem; }
+}

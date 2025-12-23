@@ -1,0 +1,149 @@
+.find__cars-left {
+  background: linear-gradient(rgba(var(--accent-rgb), 0.9), rgba(var(--accent-rgb), 0.9)),
+    url("../assets/all-images/toyota-offer-2.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 65px 35px;
+}
+
+.find__cars-left h2 {
+  font-weight: 600;
+  font-size: 2.8rem;
+}
+
+.form__group {
+  width: 30%;
+  margin-bottom: 0;
+}
+
+.form__group input {
+  border: 1px solid #7c8a972a;
+  padding: 8px 12px;
+
+  width: 100%;
+  outline: none;
+}
+.form__group input::placeholder {
+  color: #7c8a97;
+}
+
+.form {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 14px;
+}
+
+
+.select__group {
+  width: 30%;
+}
+
+.select__group select {
+  width: 100%;
+  padding: 10px 15px;
+  border: 1px solid #7c8a972a;
+  outline: none;
+  color: #7c8a97;
+}
+
+.hero__slider-section {
+  position: relative;
+  z-index: 10;
+  margin-bottom: 200px;
+}
+
+.hero__form {
+  position: absolute;
+  bottom: -150px;
+  z-index: 11;
+  width: 100%;
+}
+
+.form__row {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(212,175,55,0.18);
+  box-shadow: 0 14px 35px rgba(0,0,0,0.45);
+  border-radius: 14px;
+}
+
+
+.journey__time::before {
+  content: "Journey time";
+  margin-right: 0.8rem;
+  color: #7c8a97;
+}
+
+.find__car-btn {
+  background: var(--accent) !important;
+  color: #000 !important;
+  font-weight: 700;
+}
+
+
+@media only screen and (max-width: 992px) {
+  .find__cars-left {
+    padding: 65px 22px;
+  }
+
+  .find__cars-left h2 {
+    font-size: 1.5rem;
+  }
+
+  .form {
+    padding: 30px 10px;
+  }
+
+  .form__group input,
+  .select__group select {
+    padding: 7px 10px;
+    font-size: 0.8rem;
+  }
+
+  .hero__form {
+    bottom: -100px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .find__cars-left {
+    padding-top: 20px;
+    padding-bottom: 0;
+    background: #fff;
+    text-align: center;
+  }
+
+  .form {
+    padding: 20px 10px;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .form__group {
+    width: 100%;
+    margin: auto;
+    margin-bottom: 15px;
+  }
+
+  .form__group input {
+    font-size: 0.7rem !important;
+  }
+
+  .select__group {
+    width: 100%;
+    padding-right: 10px;
+    font-size: 0.7rem;
+  }
+
+  .find__car-btn {
+    font-size: 0.8rem;
+  }
+
+  .find__cars-left h2 {
+    font-size: 1rem;
+  }
+
+  .hero__form {
+    bottom: -250px;
+  }
+}

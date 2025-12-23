@@ -1,0 +1,28 @@
+:root{
+  --primary: #0b0b0b;          /* black */
+  --primary-rgb: 11,11,11;
+
+  --accent: #d4af37;           /* gold */
+  --accent-rgb: 212,175,55;
+
+  --text: #ffffff;
+  --muted: rgba(255,255,255,0.7);
+  --border: rgba(212,175,55,0.25);
+  --card: rgba(255,255,255,0.03);
+}
+
+/* global */
+body{ background: var(--primary); color: var(--text); }
+a:hover{ color: var(--accent); }
+
+/* buttons */
+.btn-primary{
+  background: var(--accent) !important;
+  border-color: var(--accent) !important;
+  color: #000 !important;
+}
+.btn-dark{
+  background: #111 !important;
+  border-color: var(--border) !important;
+  color: var(--text) !important;
+}
